@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T21:34:17Z",
+  "updatedAt": "2026-12-29T06:17:28Z",
   "signature": "",
   "rules": [],
   "latest": {
-    "version": "0.2.6+8",
-    "tag": "v0.2.6.8",
-    "notesUrl": "https://github.com/geshpoyo/MeloDear-releases/releases/tag/v0.2.6.8",
+    "version": "0.2.7+0",
+    "tag": "v0.2.7.0",
+    "notesUrl": "https://github.com/geshpoyo/MeloDear-releases/releases/tag/v0.2.7.0",
     "msi": {
-      "url": "https://github.com/geshpoyo/MeloDear-releases/releases/download/v0.2.6.8/MeloDear-0.2.6.8-x64.msi",
-      "sha256": "017785dc019874c7193359e022610d6325fd46760b6b9160e4739bfab8e16e5a",
-      "size": 76914688
+      "url": "https://github.com/geshpoyo/MeloDear-releases/releases/download/v0.2.7.0/MeloDear-0.2.7.0-x64.msi",
+      "sha256": "80611bc2a4020ef4cd56e4f2d03ec984cb4e3d2f0e2fbf9cf139f4121ce0c861",
+      "size": 81539072
     }
   }
 }
